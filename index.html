@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Didi Food</title>
+  <script>
+    function abrirDidi() {
+      // Intenta abrir la app de Didi Food
+      window.location.href = "didi-food://food/store/5764610182387336837/5815food/";
+      // Si no tiene la app, después de 1 segundo lo manda al navegador
+      setTimeout(function() {
+        window.location.href = "https://www.didi-food.com/es-419/food/store/5764610182387336837/5815food/?pl=eyJwb2lJZCI6IkNoSUpCd1VBUkJ4ZjU0WVJ6X0JMRkR5S0NaWSIsImRpc3BsYXlOYW1lIjoiQ2VudHJvIENvbXVuaXRhcmlvIFBhbG8gQ2hpbm8iLCJhZGRyZXNzIjoiUGFsbyBTZWNvIDU2MDMsIFBhbG8gQ2hpbm8gTnRlLiwgMzIyOTkgSnXDoXJleiwgQ2hpaC4iLCJsYXQiOjMxLjY5MjczMTUsImxuZyI6LTEwNi40OTE1MjcxLCJzcmNUYWciOiJnb29nbGVfdGV4dHNlYXJjaF9nZyIsInBvaVNyY1RhZyI6Im1hbnVhbF9zdWciLCJjb29yZGluYXRlVHlwZSI6Indnczg0IiwiY2l0eUlkIjo1MjA4MDgwMCwiY2l0eSI6Ikp1w6FyZXooQ0hJSCkiLCJzZWFyY2hJZCI6IjBhOGY2MDY5NjkwODRmYzgxMjZmM2E0ZTAzMGIwNDAyIiwiYWRkcmVzc0FsbCI6IkNlbnRybyBDb211bml0YXJpbyBQYWxvIENoaW5vLCBQYWxvIFNlY28gNTYwMywgUGFsbyBDaGlubyBOdGUuLCAzMjI5OSBKdcOhcmV6LCBDaGloLiIsImFkZHJlc3NBbGxEaXNwbGF5IjoiUGFsbyBTZWNvIDU2MDMsIFBhbG8gQ2hpbm8gTnRlLiwgMzIyOTkgSnXDoXJleiwgQ2hpaCIsImNvdW50cnlDb2RlIjoiTVgiLCJjb3VudHJ5SWQiOjUyLCJkaXN0U3RyIjoiOTkra20iLCJkaXN0IjoxNTQ5MDg0LCJwb2lUeXBlIjoiIiwiY291bnR5SWQiOjUyMDgwODAxLCJjb3VudHlHcm91cElkIjo1MjA4MDgwMDAwMDEsImFpZCI6IiJ9#";
+      }, 1000);
+    }
+  </script>
+</head>
+<body onload="abrirDidi()" style="text-align:center; font-family:sans-serif;">
+  <h2>Abriendo tu tienda en Didi Food...</h2>
+  <p>Si no se abre automáticamente, <a href="https://www.didi-food.com/es-419/food/store/5764610182387336837/5815food/">haz clic aquí</a>.</p>
+</body>
+</html>
